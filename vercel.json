@@ -6,7 +6,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js 'sha256-Fil+c2eyhCz7BGWNcH8sEvaCrfoct4aGzpTeVTmM9lE=' 'sha256-koala0VzaTp/uo5HAFoTZD/LcvMjoiN3SpuYgPKlGG8=' 'sha256-gVGhMheZLoggHIABgfGLtomiPHmHuLgoy/TCLdS/s8o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; frame-src 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js 'sha256-Fil+c2eyhCz7BGWNcH8sEvaCrfoct4aGzpTeVTmM9lE=' 'sha256-koala0VzaTp/uo5HAFoTZD/LcvMjoiN3SpuYgPKlGG8=' 'sha256-gVGhMheZLoggHIABgfGLtomiPHmHuLgoy/TCLdS/s8o=' 'sha256-M8pPJoSwjtOWAObQjKROWy5xa9va9Tyv+P3CLj8cpx4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; frame-src 'none'; upgrade-insecure-requests"
         },
         {
           "key": "X-Frame-Options",
